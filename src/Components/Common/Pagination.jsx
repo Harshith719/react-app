@@ -25,10 +25,3 @@ export default function Pagination(props) {
     </nav>
   )
 }
-
-Pagination.propTypes = {
- itemCount: PropTypes.number.isRequired, 
- pageSize: PropTypes.number.isRequired, 
- onPageChange: PropTypes.func.isRequired, 
- currentPage: PropTypes.number.isRequired 
-}
